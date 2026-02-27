@@ -1,0 +1,38 @@
+{
+    "manifest_version": 3,
+    "name": "TabFlow - Smart Tab Manager",
+    "version": "1.0.0",
+    "description": "탭 검색, 그룹핑, 세션 저장으로 브라우저 생산성을 높이세요",
+    "permissions": [
+        "tabs",
+        "tabGroups",
+        "storage"
+    ],
+    "action": {
+        "default_popup": "index.html",
+        "default_icon": {
+            "16": "icons/icon16.png",
+            "48": "icons/icon48.png",
+            "128": "icons/icon128.png"
+        },
+        "default_title": "TabFlow"
+    },
+    "icons": {
+        "16": "icons/icon16.png",
+        "48": "icons/icon48.png",
+        "128": "icons/icon128.png"
+    },
+    "background": {
+        "service_worker": "background.js",
+        "type": "module"
+    },
+    "commands": {
+        "open-search": {
+            "suggested_key": {
+                "default": "Ctrl+Shift+K",
+                "mac": "Command+Shift+K"
+            },
+            "description": "Open tab search"
+        }
+    }
+}
